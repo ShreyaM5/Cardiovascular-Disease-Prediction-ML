@@ -1,5 +1,4 @@
-# 🫀 Hybrid Stacking Ensemble Model for Cardiovascular Disease Risk Prediction
-# CardioCare
+# 🫀CARDIOCARE: Hybrid Stacking Ensemble Model for Cardiovascular Disease Risk Prediction
 
 ## 📌 Project Overview
 
